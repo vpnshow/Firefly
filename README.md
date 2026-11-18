@@ -4,17 +4,17 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/firefly) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-飞为(Firefly) 采用 IPLC 线路和 VLESS 协议提供机场订阅，常见叫法包括“Firefly VPN”“飞为梯子”和“飞为机场”。订阅中的代理节点覆盖多种使用场景，并有月度与一次性流量方案；想判断性价比，可先区分每月重置的流量需求与低频备用需求，再结合下方测速和解锁截图核对。
-
 > [!NOTE]
 > **30 秒看懂飞为(Firefly)**
 >
-> - **最低门槛**：60GB/月年付版 ¥96；低频使用还可比较 100GB、¥100 的一次性不限时套餐。
-> - **核心特点**：主打 IPLC 专线、VLESS 协议与原生 IP，并提供月度和一次性流量方案。
-> - **优惠与场景**：新用户可用 8 折码，¥96 年付版不参与；页面展示流媒体与 AI 服务支持。
+> [访问官网](https://eoht.net/serve/airport/firefly) · [查看套餐与优惠](#firefly-vpn-plans) · [查看测速与解锁](#firefly-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠](#firefly-vpn-plans) · [查看测速与解锁](#firefly-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：年付版 ¥96、60GB/月，需一次支付全年费用；低频备用另有一次性 ¥100、总计 100GB 的不限时套餐。
+> - **线路与使用**：采用 IPLC 专线与 VLESS 订阅，页面列有原生 IP、流媒体与 AI 支持，可按客户端教程核对导入方式。
+> - **优惠条件**：新用户可用 8 折码，**¥96 年付版不参与**；其他套餐的适用范围、能否叠加周期优惠及最终实付金额，以结算页为准。
 >
+
+飞为(Firefly) 采用 IPLC 线路和 VLESS 协议提供机场订阅，常见叫法包括“Firefly VPN”“飞为梯子”和“飞为机场”。订阅中的代理节点覆盖多种使用场景，并有月度与一次性流量方案；想判断性价比，可先区分每月重置的流量需求与低频备用需求，再结合下方测速和解锁截图核对。
 
 <a id="firefly-official-website"></a>
 
