@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂飞为(Firefly)**
 >
-> [访问官网](https://eoht.net/serve/airport/firefly) · [查看套餐与优惠](#firefly-vpn-plans) · [查看测速与解锁](#firefly-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/firefly" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#firefly-vpn-plans) · [查看测速与解锁](#firefly-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付版 ¥96、60GB/月，需一次支付全年费用；低频备用另有一次性 ¥100、总计 100GB 的不限时套餐。
 > - **线路与使用**：采用 IPLC 专线与 VLESS 订阅，页面列有原生 IP、流媒体与 AI 支持，可按客户端教程核对导入方式。
