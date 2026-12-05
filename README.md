@@ -1,6 +1,6 @@
 <a id="firefly-vpn-review"></a>
 
-# 飞为(Firefly)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 飞为机场（Firefly）VPN评测：官网入口、IPLC 套餐与新人优惠
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/firefly) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,18 +9,18 @@
 >
 > <a href="https://eoht.net/serve/airport/firefly" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#firefly-vpn-plans) · [查看测速与解锁](#firefly-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：年付版 ¥96、60GB/月，需一次支付全年费用；低频备用另有一次性 ¥100、总计 100GB 的不限时套餐。
-> - **线路与使用**：采用 IPLC 专线与 VLESS 订阅，页面列有原生 IP、流媒体与 AI 支持，可按客户端教程核对导入方式。
-> - **优惠条件**：新用户可用 8 折码，**¥96 年付版不参与**；其他套餐的适用范围、能否叠加周期优惠及最终实付金额，以结算页为准。
+> - **入门方案**：月付 ¥25、150GB/月；年付小包 ¥96/年、60GB/月，一次付清。低频使用可选一次性 ¥100、总计 100GB 的不限时套餐。
+> - **线路与使用**：采用 IPLC 专线和 VLESS 订阅。拿到订阅地址后，可[按设备查看客户端安装与导入教程](https://eoht.net/serve/antiwall/summary)。
+> - **新人优惠**：`firefly` 享 8 折，**¥96 年付小包不参与**。符合条件的新用户购买其他适用年付套餐，可在年付标价上再打 8 折。
 >
 
-飞为(Firefly) 采用 IPLC 线路和 VLESS 协议提供机场订阅，常见叫法包括“Firefly VPN”“飞为梯子”和“飞为机场”。订阅中的代理节点覆盖多种使用场景，并有月度与一次性流量方案；想判断性价比，可先区分每月重置的流量需求与低频备用需求，再结合下方测速和解锁截图核对。
+飞为（Firefly）提供按月重置流量的周期套餐，也提供固定总流量的一次性套餐。每月持续使用可按流量选档，偶尔使用可比较 100GB 不限时包与年付小包。
 
 <a id="firefly-official-website"></a>
 
 ## 飞为(Firefly)VPN官网与优惠注册入口
 
-**最低门槛为 60GB/月年付版，年付 ¥96。**
+**年付版 ¥96/年，60GB/月；按月付款可选 Lite，¥25/月、150GB/月。**
 
 [立即购买飞为套餐](https://eoht.net/serve/airport/firefly)
 
@@ -49,7 +49,7 @@
 >
 > - **新用户 8 折优惠码**：`firefly`
 > - **适用条件**：仅限新用户，**¥96 年付版不参与**。
-> - 季付**9**折/年付**8**折，配合优惠码后的实时价格以结算页为准
+> - **周期优惠**：套餐介绍列有季付 9 折、年付 8 折。新用户在适用年付套餐的表列年价上可再用 `firefly` 打 8 折。
 > - **新手建议**：轻度使用选**年付版**，日常流媒体与 AI 工具推荐**Plus / Blaze**。
 >
 
@@ -104,7 +104,7 @@
 
 ### 飞为(Firefly)VPN支持哪些流媒体与 AI 服务？
 
-页面列出的支持范围包括 YouTube、Netflix、Disney+、HBO、ChatGPT、Gemini 与 Meta AI。购买后可按页面标注选择对应节点，并从[客户端教程汇总](https://eoht.net/serve/antiwall/summary)核对导入方式。
+页面列出的支持范围包括 YouTube、Netflix、Disney+、HBO、ChatGPT、Gemini 与 Meta AI。购买后可按服务和地区选择对应节点。
 
 还可比较同样主打 IPLC 与 VLESS 的[无忧链接](https://eoht.net/serve/airport/wuyou)，或查看[一次性流量包机场对比](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)、[流媒体指南](https://eoht.net/streaming/summary)、[AI 使用指南](https://eoht.net/ai/summary)与[三天测试指南](https://eoht.net/serve/routes/choose-guide)。
 
