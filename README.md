@@ -10,8 +10,8 @@
 > <a href="https://eoht.net/serve/airport/firefly" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#firefly-vpn-plans) · [查看测速与解锁](#firefly-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：月付 ¥25、150GB/月；年付小包 ¥96/年、60GB/月，一次付清。低频使用可选一次性 ¥100、总计 100GB 的不限时套餐。
-> - **线路与使用**：采用 IPLC 专线和 VLESS 订阅。拿到订阅地址后，可[按设备查看客户端安装与导入教程](https://eoht.net/serve/antiwall/summary)。
 > - **新人优惠**：`firefly` 享 8 折，**¥96 年付小包不参与**。符合条件的新用户购买其他适用年付套餐，可在年付标价上再打 8 折。
+> - **线路与使用**：采用 IPLC 专线和 VLESS 订阅。拿到订阅地址后，可[按设备查看客户端安装与导入教程](https://eoht.net/serve/antiwall/summary)。
 >
 
 飞为（Firefly）提供按月重置流量的周期套餐，也提供固定总流量的一次性套餐。每月持续使用可按流量选档，偶尔使用可比较 100GB 不限时包与年付小包。
